@@ -1,0 +1,1 @@
+var json_cafeteriaHallParkingZone6_7 = {"type":"FeatureCollection","name":"cafeteriaHallParkingZone6_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
